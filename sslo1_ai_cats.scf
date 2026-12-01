@@ -31,6 +31,7 @@ sys url-db url-category /Common/Generative_AI_-_Multimedia {
         }
         https://\*aistudio.google.com\* {
             type glob-match
+        }
     }
 }
 sys url-db url-category /Common/Generative_AI_-_Text_and_Code {

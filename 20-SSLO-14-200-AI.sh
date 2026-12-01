@@ -28,6 +28,9 @@ sleep 45
 # confirm sslo1 is active
 for i in {1..30}; do [ "$(sudo ssh root@192.168.1.31 cat /var/prompt/ps1)" = "Active" ] && break; sleep 5; done
 
+# Manual command to create URL Custom Categories
+# sudo ssh 192.168.1.31 tmsh create sys url-db url-category Generative_AI_-_Conversation display-name "Generative AI - Conversation" default-action allow { urls add { https://\*mem.ai\* { type glob-match } } }
+
 # merge in swg_profile configs
 sudo ssh 192.168.1.31 tmsh load sys config merge file $SCF
 sudo ssh 192.168.1.31 tmsh save sys config

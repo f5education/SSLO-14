@@ -9,10 +9,9 @@ sys url-db url-category /Common/Generative_AI_-_Conversation {
     initial-disposition 4
     is-custom true
     urls {
-        https://\*.mem.ai/ {
+        https://\*.mem.ai* {
             type glob-match
         }
-        https://get.mem.ai/ { }
     }
 }
 sys url-db url-category /Common/Generative_AI_-_Multimedia {
@@ -24,14 +23,14 @@ sys url-db url-category /Common/Generative_AI_-_Multimedia {
     initial-disposition 4
     is-custom true
     urls {
-        https://\*.artlist.io {
+        https://\*.artlist.io* {
             type glob-match
         }
-        https://\*.elevenlabs.io {
+        https://\*.elevenlabs.io* {
             type glob-match
         }
-        https://artlist.io { }
-        https://elevenlabs.io { }
+        https://\*aistudio.google.com* {
+            type glob-match
     }
 }
 sys url-db url-category /Common/Generative_AI_-_Text_and_Code {
@@ -43,25 +42,21 @@ sys url-db url-category /Common/Generative_AI_-_Text_and_Code {
     initial-disposition 4
     is-custom true
     urls {
-        https://\*.chatgpt.com {
+        https://\*.chatgpt.com* {
             type glob-match
         }
-        https://\*.claude.ai {
+        https://\*.claude.ai* {
             type glob-match
         }
-        https://\*.copilot.com {
+        https://\*.copilot.com* {
             type glob-match
         }
-        https://\*.openai.com {
+        https://\*.openai.com* {
             type glob-match
         }
-        https://chatgpt.com { }
-        https://copilot.com { }
-        https://gemini.google.com {
+        https://\*gemini.google.com* {
             type glob-match
         }
-        https://openai.com { }
-        https://www.copilot.com { }
     }
 }
 sys url-db url-category /Common/Other_AI_ML_Applications {
@@ -73,13 +68,11 @@ sys url-db url-category /Common/Other_AI_ML_Applications {
     initial-disposition 4
     is-custom true
     urls {
-        https://\*.deevid.ai {
+        https://\*.deevid.ai* {
             type glob-match
         }
-        https://\*.openart.ai {
+        https://\*.openart.ai* {
             type glob-match
         }
-        https://deevid.ai { }
-        https://openart.ai { }
     }
 }

@@ -4,15 +4,18 @@ for i in {1..12}; do [ "$(sudo ssh root@192.168.1.31 cat /var/prompt/ps1)" = "Ac
 UCS=sslo1_ai.ucs
 SCF=sslo1_ai_cats.scf
 CSV=local_user_db.csv
+PFX=ca-f5trn-com.pfx
 
 # copy files from GitHub
 #curl --silent https://raw.githubusercontent.com/f5education/$COURSE_ID/main/$UCS --output /tmp/$UCS
 curl --silent https://raw.githubusercontent.com/f5education/$COURSE_ID/main/$SCF --output /tmp/$SCF
 curl --silent https://raw.githubusercontent.com/f5education/$COURSE_ID/main/$CSV --output /home/student/Downloads/$CSV
+curl --silent https://raw.githubusercontent.com/f5education/$COURSE_ID/main/certs/$PFX --output /home/student/Downloads/$PFX
 
 # copy files to bigip1
 #sudo scp /tmp/$UCS 192.168.1.31:/var/local/ucs
 sudo scp /tmp/$SCF 192.168.1.31:/var/local/scf
+sudo scp /home/student/Downloads/$PFX 192.168.1.31:/var/tmp
 
 # Load UCS into BIGIP01
 #sudo ssh 192.168.1.31 tmsh load sys ucs $UCS no-license
@@ -20,6 +23,10 @@ sudo scp /tmp/$SCF 192.168.1.31:/var/local/scf
 
 # confirm bigip1 is active
 #for i in {1..12}; do [ "$(sudo ssh root@192.168.1.31 cat /var/prompt/ps1)" = "Active" ] && break; sleep 5; done
+
+# Install PFX file into bigip
+sudo ssh 192.168.1.31 tmsh install sys crypto pkcs12 ca-f5trn-com from-local-file /var/tmp/$PFX passphrase f5trn1
+
 
 # provision APM
 sudo ssh 192.168.1.31 tmsh modify sys provision apm level minimum

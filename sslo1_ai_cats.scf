@@ -23,10 +23,10 @@ sys url-db url-category /Common/Generative_AI_-_Multimedia {
     initial-disposition 4
     is-custom true
     urls {
-        https://\*.artlist.io\* {
+        https://\*artlist.io\* {
             type glob-match
         }
-        https://\*.elevenlabs.io\* {
+        https://\*elevenlabs.io\* {
             type glob-match
         }
         https://\*aistudio.google.com\* {
@@ -43,16 +43,16 @@ sys url-db url-category /Common/Generative_AI_-_Text_and_Code {
     initial-disposition 4
     is-custom true
     urls {
-        https://\*.chatgpt.com\* {
+        https://\*chatgpt.com\* {
             type glob-match
         }
-        https://\*.claude.ai\* {
+        https://\*claude.ai\* {
             type glob-match
         }
-        https://\*.copilot.com\* {
+        https://\*copilot.com\* {
             type glob-match
         }
-        https://\*.openai.com\* {
+        https://\*openai.com\* {
             type glob-match
         }
         https://\*gemini.google.com\* {
@@ -69,10 +69,10 @@ sys url-db url-category /Common/Other_AI_ML_Applications {
     initial-disposition 4
     is-custom true
     urls {
-        https://\*.deevid.ai\* {
+        https://\*deevid.ai\* {
             type glob-match
         }
-        https://\*.openart.ai\* {
+        https://\*openart.ai\* {
             type glob-match
         }
     }

@@ -34,7 +34,7 @@ sys url-db url-category /Common/Generative_AI_-_Multimedia {
         }
     }
 }
-sys url-db url-category /Common/Generative_AI_-_Text_and_Code {
+sys url-db url-category /Common/Generative_AI_-_Text_&_Code {
     cat-id 0
     cat-number 1905
     default-action allow

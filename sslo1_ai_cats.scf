@@ -38,7 +38,7 @@ sys url-db url-category /Common/Generative_AI_-_Text_&_Code {
     cat-id 0
     cat-number 1905
     default-action allow
-    display-name "Generative AI - Text and Code"
+    display-name "Generative AI - Text & Code"
     f5-id 17005
     initial-disposition 4
     is-custom true

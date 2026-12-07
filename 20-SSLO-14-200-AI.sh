@@ -29,11 +29,11 @@ sudo ssh 192.168.1.31 tmsh install sys crypto pkcs12 ca-f5trn-com from-local-fil
 
 
 # provision APM
-sudo ssh 192.168.1.31 tmsh modify sys provision apm level minimum
-sleep 45
+#sudo ssh 192.168.1.31 tmsh modify sys provision apm level minimum
+#sleep 45
 
 # confirm sslo1 is active
-for i in {1..30}; do [ "$(sudo ssh root@192.168.1.31 cat /var/prompt/ps1)" = "Active" ] && break; sleep 5; done
+#for i in {1..30}; do [ "$(sudo ssh root@192.168.1.31 cat /var/prompt/ps1)" = "Active" ] && break; sleep 5; done
 
 # Manual command to create URL Custom Categories
 # sudo ssh 192.168.1.31 tmsh create sys url-db url-category Generative_AI_-_Conversation display-name "Generative AI - Conversation" default-action allow { urls add { https://\*mem.ai\* { type glob-match } } }

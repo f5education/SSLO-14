@@ -26,7 +26,7 @@ sys url-db url-category /Common/Generative_AI_-_Multimedia {
         https://\*artlist.io\* {
             type glob-match
         }
-        https://\*elevenlabs.io\* {
+        https://\*elevenlabs.io {
             type glob-match
         }
         https://\*aistudio.google.com\* {
